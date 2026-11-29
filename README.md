@@ -1,32 +1,57 @@
-# David Kofi Peprah
+<h1 align="center">DAVID KOFI PEPRAH</h1>
 
-**Physicist | Scientific Computing & Data Science Researcher**
+<p align="center"><strong>Physicist | Scientific Computing &amp; Data Science Researcher</strong></p>
 
-My research applies computational and statistical methods to problems in physics, materials science, and geoscience.
+Physics • Mathematics • Computing • Machine Learning
 
-## Academic qualifications
+---
 
-- MSc Physics
-- BSc Physics with Computing
-- Postgraduate Diploma in Cybersecurity
+## About Me
 
-## Research interests
+I am a physics-trained researcher with a multidisciplinary background in applied mathematics, scientific computing, statistical modelling and cybersecurity.
 
-Computational physics, scientific computing, applied mathematics, machine learning, statistical modelling, materials informatics, computational geoscience, and high-performance computing.
+My research focuses on applying computational and data-driven methodologies to complex scientific and engineering problems.
 
-## Featured research
+---
 
-### [STEEL-PROJECT](https://github.com/PeprahDavid/STEEL-PROJECT)
+## Academic Background
 
-Investigates how steel composition and continuous-cooling conditions relate to ferrite transformation temperatures. The research notebooks explore regression, interaction effects, and multivariate methods including principal component analysis and partial least squares.
+- Master of Science — Physics
+- Bachelor of Science — Physics with Computing
+- Postgraduate Diploma — Cybersecurity
 
-### [MACHINE-LEARNING](https://github.com/PeprahDavid/MACHINE-LEARNING)
+---
 
-Explores statistical learning methods for predicting steel transformation temperatures, including ordinary, weighted, and generalized least squares, ridge regression, and interaction models. The repository also includes a separate k-nearest-neighbours classification exercise using the Iris dataset.
+## Research Interests
 
-## Additional research areas
+- Computational Physics
+- Machine Learning
+- Statistical Modelling
+- Computational Geoscience
+- Materials Informatics
+- High-Performance Computing
 
-- Climate and aridity modelling in Ghana
-- Predictive modelling for bauxite
-- Parallel scientific computing with the Message Passing Interface (MPI)
-- Machine learning for smart cities
+---
+
+## Featured Research Projects
+
+### Steel Phase Transformation Modelling
+
+Predictive modelling of steel transformation temperatures using regularized regression, chemical interactions and multivariate statistical techniques.
+
+Repository: <https://github.com/PeprahDavid/STEEL-PROJECT/tree/modernization/research-portfolio>
+
+### Statistical and Machine Learning
+
+Regression algorithms, statistical inference, model diagnostics, predictive analytics and classification.
+
+Repository: <https://github.com/PeprahDavid/MACHINE-LEARNING/tree/modernization/research-portfolio>
+
+---
+
+## Additional Research Areas
+
+- Climate modelling and aridity prediction in Ghana.
+- Bauxite exploration and predictive geoscience.
+- Parallel scientific computing using MPI.
+- Applied machine learning for smart cities.
