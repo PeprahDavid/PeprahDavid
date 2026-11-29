@@ -33,6 +33,13 @@ My research focuses on applying computational and data-driven methodologies to c
 
 ---
 
+## Selected Peer-Reviewed Publications
+
+- **Bias-corrected NASA data for aridity index estimation over tropical climates in Ghana, West Africa.** *Journal of Hydrology: Regional Studies*, 51, 101610 (2024). [Publication](https://doi.org/10.1016/j.ejrh.2023.101610)
+- **Electronic and Magnetic Properties of Ga, As/Br and Partial-Hydrogenation Doped Stanene: First-Principles Calculations.** *Advanced Theory and Simulations*, 8(8), 2401396 (2025). [Publication](https://doi.org/10.1002/adts.202401396)
+
+---
+
 ## Featured Research Projects
 
 ### Steel Phase Transformation Modelling
