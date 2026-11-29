@@ -56,6 +56,20 @@ Repository: <https://github.com/PeprahDavid/MACHINE-LEARNING/tree/modernization/
 
 ---
 
+### Ghana Aridity Modelling
+
+Companion repository for the NASA POWER aridity study in Ghana.
+
+Repository: <https://github.com/PeprahDavid/GHANA-ARIDITY-MODELLING>
+
+### Stanene DFT
+
+Companion repository for the published first-principles study of doped stanene.
+
+Repository: <https://github.com/PeprahDavid/STANENE-DFT>
+
+---
+
 ## Additional Research Areas
 
 - Climate modelling and aridity prediction in Ghana.
